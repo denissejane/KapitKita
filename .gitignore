@@ -1,6 +1,25 @@
-contract1\target
-/target/
+# Cargo build artifacts
+target/
+*/target/
 Cargo.lock
+
+# Debug symbols
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Environment files
 .env
+.env.local
+
+# Logs
 *.log
