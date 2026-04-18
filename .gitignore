@@ -3,6 +3,10 @@ target/
 */target/
 Cargo.lock
 
+# Test artifacts
+test_snapshots/
+*/test_snapshots/
+
 # Debug symbols
 *.pdb
 
