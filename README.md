@@ -55,15 +55,10 @@ kapit-kita/
 │   └── Cargo.toml
 ├── frontend/
 │   ├── src/
-│   │   ├── lib/
-│   │   │   ├── stellar.ts      # Contract invocations, balance reads
-│   │   │   ├── freighter.ts    # Wallet connect and signing
-│   │   │   └── config.ts       # Environment constants
-│   │   ├── views/              # Page-level components
-│   │   ├── components/         # Shared UI components
-│   │   ├── types/              # TypeScript interfaces
-│   │   └── styles/             # Global CSS design system
-│   └── .env                    # Environment variables
+│   │   ├── app.jsx
+│   │   ├── main.jsx
+│   ├── views/
+│   │   ├── kapitkita.jsx
 └── README.md
 ```
 
@@ -83,8 +78,11 @@ kapit-kita/
 
 Deployed on Stellar testnet:
 ```
-<YOUR_CONTRACT_ID>
+Contract ID: CDYIFNYMUWGAHIN5HNVCCPCDWLOSZJNWC3XDJDALKM5BDIP7BXLNXYUW
 ```
+Explorer: https://stellar.expert/explorer/testnet/contract/CDYIFNYMUWGAHIN5HNVCCPCDWLOSZJNWC3XDJDALKM5BDIP7BXLNXYUW 
+
+<img width="1880" height="850" alt="Image" src="https://github.com/user-attachments/assets/05faa8f3-16e1-480e-8682-4effcd74af36" />
 
 ### Contract Functions
 
@@ -144,26 +142,6 @@ soroban contract deploy \
   --source deployer \
   --network testnet
 ```
-
-### Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-The app runs at `http://localhost:5173`.
-
-**Environment variables** (`.env`):
-
-```env
-VITE_CONTRACT_ID=<deployed contract ID>
-VITE_NETWORK=testnet
-VITE_STELLAR_RPC_URL=https://soroban-testnet.stellar.org
-```
-
----
 
 ## Sample CLI Invocations
 
